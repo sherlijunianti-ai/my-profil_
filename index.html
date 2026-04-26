@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Serli</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e8dcd5, #f5f1ed);
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: #fffaf7;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* ANIMASI */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.header img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 5px solid #d6b8a5;
+  object-fit: cover;
+}
+.header-text h1 {
+  margin: 0;
+  color: #7a5c4d;
+}
+.header-text p {
+  margin: 3px 0;
+  color: #a08374;
+}
+.tagline {
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 8px;
+  margin-right: 8px;
+  padding: 8px 16px;
+  background: #b08968;
+  color: white;
+  border-radius: 15px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* SECTION */
+.section {
+  margin-top: 20px;
+}
+.section h2 {
+  color: #7a5c4d;
+  font-size: 18px;
+}
+.card {
+  background: #f4ebe6;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* TAG */
+.tag {
+  background: #b08968;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+  margin: 3px;
+  display: inline-block;
+  font-size: 13px;
+}
+
+/* FLOAT WA */
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #b08968;
+  color: white;
+  border-radius: 50px;
+  padding: 12px 18px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(176,137,104, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(176,137,104, 0); }
+}
+
+@media(max-width:700px){
+  .grid { grid-template-columns: 1fr; }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HEADER -->
+<div class="header fade-in">
+  <img src="serli.jpg.jpeg">
+  <div class="header-text">
+    <h1>Serli Jumianti</h1>
+    <p>Mahasiswa D3 Komputerisasi Akuntansi</p>
+    <p class="tagline">Menggabungkan kreativitas dan ketelitian dalam setiap pekerjaan</p>
+
+    <a href="https://wa.me/6285795075292" class="btn">Open Freelance</a>
+    <a href="#kontak" class="btn">Hubungi Saya</a>
+    <a href="#" class="btn">Download CV</a>
+  </div>
+</div>
+
+<!-- TENTANG -->
+<div class="section fade-in">
+  <h2>Tentang Saya</h2>
+  <div class="card">
+    Mahasiswa D3 Komputerisasi Akuntansi dengan minat pada bidang digital dan manajemen data. 
+    Berpengalaman dalam desain, administrasi, dan pengelolaan media sosial.
+  </div>
+</div>
+
+<div class="grid fade-in">
+
+<!-- PENDIDIKAN -->
+<div class="section">
+  <h2>Pendidikan</h2>
+  <div class="card">
+    <b>SMK Negeri 3 Kota Sukabumi</b><br>
+    Tata Busana (2019–2023)<br><br>
+    <b>D3 Komputerisasi Akuntansi</b><br>
+    2025–Sekarang
+  </div>
+</div>
+
+<!-- PENGALAMAN -->
+<div class="section">
+  <h2>Pengalaman</h2>
+  <div class="card">
+    <b>BEM Kastrad</b><br>
+    Desain & Admin (2025)
+  </div>
+</div>
+
+</div>
+
+<!-- SKILL -->
+<div class="section fade-in">
+  <h2>Skill</h2>
+  <div class="card">
+    <span class="tag">Excel (Mahir)</span>
+    <span class="tag">HTML & CSS (Menengah)</span>
+    <span class="tag">Canva (Menengah)</span>
+    <span class="tag">Menjahit (Mahir)</span>
+  </div>
+</div>
+
+<!-- TOOLS -->
+<div class="section fade-in">
+  <h2>Tools</h2>
+  <div class="card">
+    <span class="tag">Microsoft Excel</span>
+    <span class="tag">Canva</span>
+    <span class="tag">VS Code</span>
+  </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="section fade-in">
+  <h2>Portfolio</h2>
+  <div class="card">
+    Lihat hasil desain & konten saya di:
+    <br><br>
+    <a href="https://instagram.com/kastrad.esparta" class="btn" target="_blank">
+      Lihat Portfolio Instagram
+    </a>
+  </div>
+</div>
+
+<!-- KONTAK -->
+<div class="section fade-in" id="kontak">
+  <h2>Kontak</h2>
+  <div class="card">
+    Instagram: _srly6 <br>
+    WhatsApp: 085795075292 <br>
+    Email: sherli.junianti@gmail.com
+  </div>
+</div>
+
+</div>
+
+<a href="https://wa.me/6285795075292" class="wa-float">
+  <i class="fa-brands fa-whatsapp"></i> Chat Saya
+</a>
+
+<script>
+const els = document.querySelectorAll('.fade-in');
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add('show'); }
+  });
+});
+els.forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
